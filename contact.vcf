@@ -1,6 +1,7 @@
 BEGIN:VCARD
 VERSION:3.0
-N:AJX chauffeur privé;;;;
-FN:AJX chauffeur privé
+N:;Antonin;;;
+FN:Antonin
+ORG:AJX chauffeur privé
 TEL;TYPE=CELL:+33781684476
 END:VCARD
